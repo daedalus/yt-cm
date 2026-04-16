@@ -12,6 +12,12 @@ A CLI tool for managing YouTube authentication cookies in Netscape format. Valid
 pip install yt-cm
 ```
 
+Or with uv:
+
+```bash
+uv pip install yt-cm
+```
+
 Or install from source:
 
 ```bash
